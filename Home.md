@@ -1,7 +1,7 @@
-Seja bem-vindo! 
+Seja bem-vindo(a)! 
 
 Este projeto foi desenvolvido para ser uma ferramenta de mapeamento de alunos e egressos do curso de Sistemas para Internet em relação ao mercado de trabalho. 
 
 Saiba mais:
 
-1.[Descrição](https://github.com/vhlobacz/projeto-mapeamento-profissional/wiki/Descri%C3%A7%C3%A3o%E2%80%90do%E2%80%90Projeto)
+1. [Descrição](https://github.com/vhlobacz/projeto-mapeamento-profissional/wiki/Descri%C3%A7%C3%A3o%E2%80%90do%E2%80%90Projeto)
