@@ -9,7 +9,6 @@ O sistema oferece uma gama de funcionalidades que auxiliam os professores do dep
 * Visualizar os perfis profissionais dos alunos, permitindo um acompanhamento detalhado de seu desenvolvimento.
 
 Para os discentes do curso, o sistema oferece diversas funcionalidades, como:
-* Realizar login através de suas informações institucionais da UTFPR.
 * Criar um perfil, incluindo dados pessoais e profissionais, além de habilidades técnicas e sociais.
 * Compartilhar seu perfil com outros usuários da plataforma, facilitando a construção de conexões profissionais.
 
