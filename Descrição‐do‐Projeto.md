@@ -1,14 +1,14 @@
 ## Tema
 
-O Sistema de Mapeamento Profissional é uma plataforma projetada para mapear o desenvolvimento de carreira de alunos e egressos do curso de Sistemas para Internet, além de permitir que eles se conectem e compartilhem experiências. Através dessa ferramenta, busca-se entender melhor o perfil profissional dos usuários, identificando as tecnologias mais requisitadas no mercado, médias salariais, designações profissionais mais comuns e outros aspectos relevantes do ambiente profissional.
+O Sistema de Mapeamento Profissional é uma plataforma projetada para mapear o desenvolvimento de carreira de alunos e egressos do curso de Sistemas para Internet. Através dessa ferramenta, busca-se entender melhor o perfil profissional dos usuários, identificando as tecnologias mais requisitadas no mercado, médias salariais, designações profissionais mais comuns e outros aspectos relevantes do ambiente profissional.
 
 ## Descrição
-O sistema oferece uma gama de funcionalidades que auxiliam os professores do departamento acadêmico na gestão e análise do progresso profissional dos alunos. Dentre as principais ferramentas, destacam-se:
+O sistema oferece funcionalidades que auxiliam os professores do departamento acadêmico na gestão e análise do progresso profissional dos alunos. Dentre as principais funcionalidades, destacam-se:
 * Acessar uma visão geral e atualizada sobre o desempenho dos alunos no mercado de trabalho, com dados sobre suas áreas de atuação, tecnologias dominadas e outras informações relevantes através de uma dashboard.
 * Visualizar uma lista completa de todos os alunos e ex-alunos inscritos na plataforma.
 * Visualizar os perfis profissionais dos alunos, permitindo um acompanhamento detalhado de seu desenvolvimento.
 
-Para os discentes do curso, o sistema oferece diversas funcionalidades, como:
+Para os discentes do curso, o sistema oferece funcionalidades, como:
 * Criar um perfil, incluindo dados pessoais e profissionais, além de habilidades técnicas e sociais.
 * Compartilhar seu perfil com outros usuários da plataforma.
 
