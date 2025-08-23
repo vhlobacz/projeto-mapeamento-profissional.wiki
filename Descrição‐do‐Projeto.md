@@ -13,7 +13,7 @@ Para os discentes do curso, o sistema oferece diversas funcionalidades, como:
 * Criar um perfil, incluindo dados pessoais e profissionais, além de habilidades técnicas e sociais.
 * Compartilhar seu perfil com outros usuários da plataforma, facilitando a construção de conexões profissionais.
 
-## Perspectivas:
+## Impacto Esperado
 A longo prazo, o levantamento de dados sobre o mercado de trabalho permitirá correlacionar cargos e salários com a formação acadêmica, possibilitando a análise do impacto do ensino superior nas contratações realizadas pelas empresas. As informações obtidas sobre egressos e alunos contribuirão para identificar padrões de mercado que possam auxiliar os docentes na orientação de novos estudantes com interesses profissionais semelhantes, direcionando-os para trajetórias que aumentem suas chances de sucesso. Além disso, esses dados proporcionarão uma visão estratégica para manter o curso alinhado às demandas do mercado de trabalho.
 
 ## Requisitos Técnicos
