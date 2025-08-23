@@ -5,7 +5,7 @@ O Sistema de Mapeamento Profissional é uma plataforma projetada para mapear o d
 ## Descrição
 O sistema oferece uma gama de funcionalidades que auxiliam os professores do departamento acadêmico na gestão e análise do progresso profissional dos alunos. Dentre as principais ferramentas, destacam-se:
 * Acessar uma visão geral e atualizada sobre o desempenho dos alunos no mercado de trabalho, com dados sobre suas áreas de atuação, tecnologias dominadas e outras informações relevantes através de uma dashboard.
-* Visualizar uma lista completa de todos os alunos e ex-alunos inscritos na plataforma, facilitando o acompanhamento e a organização das informações de cada usuário.
+* Visualizar uma lista completa de todos os alunos e ex-alunos inscritos na plataforma.
 * Visualizar os perfis profissionais dos alunos, permitindo um acompanhamento detalhado de seu desenvolvimento.
 
 Para os discentes do curso, o sistema oferece diversas funcionalidades, como:
