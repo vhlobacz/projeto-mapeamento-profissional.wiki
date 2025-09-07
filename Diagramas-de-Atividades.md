@@ -24,3 +24,5 @@ Nesta etapa, o professor poderá acessar e visualizar as informações dos aluno
 
 [Diagrama 3](https://github.com/user-attachments/files/22199084/SIMP-3.pdf)
 
+Os diagramas apresentados foram elaborados com base no conteúdo do livro Análise e Design Orientados a Objetos para Sistemas de Informação: Modelagem com UML, OCL e IFML.
+
