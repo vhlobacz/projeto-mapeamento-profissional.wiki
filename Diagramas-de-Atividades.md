@@ -18,6 +18,5 @@ Para que isso ocorra, o sistema será estruturado em três diagramas principais:
 
 **3) Utilização pelo Professor:** Nesta etapa, o professor poderá acessar e visualizar as informações dos alunos, permitindo análises sobre relação às demandas do mercado de trabalho.
 
-<img width="2382" height="3003" alt="SIMP" src="https://github.com/user-attachments/assets/c1eaec6c-2a25-4716-87f4-591b8906600f" />
-
+[Diagrama 3](https://github.com/user-attachments/files/22199084/SIMP-3.pdf)
 
