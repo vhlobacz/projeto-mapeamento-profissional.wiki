@@ -8,12 +8,12 @@ Para que isso ocorra, o sistema será estruturado em três diagramas principais:
 
 [Diagrama 1](https://github.com/user-attachments/files/22199002/SIMP-1.pdf)
 ***
-**2) Complementação do Perfil:** O aluno poderá inserir informações adicionais, proporcionando um perfil mais completo e detalhado.
+**2) Complementação do Perfil:** Nesta fase, o aluno poderá inserir informações adicionais, proporcionando um perfil mais completo e detalhado.
 
 [Diagrama 2](https://github.com/user-attachments/files/22199062/diagrama-2.pdf)
 ***
 
-**3) Utilização do sistema pelo Professor:** Nesta etapa, o professor poderá acessar e visualizar as informações dos alunos, permitindo análises sobre às demandas do mercado de trabalho.
+**3) Utilização do Sistema pelo Professor:** Nesta etapa, o professor poderá acessar e visualizar as informações dos alunos, permitindo análises sobre as demandas do mercado de trabalho.
 
 [Diagrama 3](https://github.com/user-attachments/files/22199084/SIMP-3.pdf)
 
