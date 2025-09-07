@@ -23,6 +23,7 @@ Nesta fase, o aluno poderá inserir informações adicionais, proporcionando um 
 Nesta etapa, o professor poderá acessar e visualizar as informações dos alunos, permitindo análises sobre as demandas do mercado de trabalho.
 
 [Diagrama 3](https://github.com/user-attachments/files/22199084/SIMP-3.pdf)
+***
 
 Os diagramas apresentados foram elaborados com base no conteúdo do livro Análise e Design Orientados a Objetos para Sistemas de Informação: Modelagem com UML, OCL e IFML.
 
