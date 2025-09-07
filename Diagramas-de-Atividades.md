@@ -4,7 +4,7 @@ O mapeamento realizado pelo sistema provém da criação de um perfil individual
 
 Para que isso ocorra, o sistema será estruturado em três diagramas principais:
 
-###1) Criação do Perfil Básico:
+### 1) Criação do Perfil Básico:
 Nesta fase, o aluno preencherá informações iniciais essenciais para o início do mapeamento.
 
 [Diagrama 1](https://github.com/user-attachments/files/22199002/SIMP-1.pdf)
