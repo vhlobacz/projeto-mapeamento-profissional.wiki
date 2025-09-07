@@ -7,6 +7,7 @@ O mapeamento realizado pelo sistema provém da criação de um perfil individual
 
 Para que isso ocorra, o sistema será estruturado em três diagramas principais:
 
+
 #### 1) Criação do Perfil Básico:
 Nesta fase, o aluno preencherá informações iniciais essenciais para o início do mapeamento.
 
