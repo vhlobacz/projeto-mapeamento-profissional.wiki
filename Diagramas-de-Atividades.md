@@ -6,7 +6,8 @@ Para que isso ocorra, o sistema será estruturado em três diagramas principais:
 
 **1) Criação do Perfil Básico:** Nesta fase, o aluno preencherá informações iniciais essenciais para o inicio do mapeamento.
 
-**[Diagrama 1]**(https://github.com/user-attachments/files/22199002/SIMP-1.pdf)
+[Diagrama 1](https://github.com/user-attachments/files/22199002/SIMP-1.pdf)
+***
 
 
 
