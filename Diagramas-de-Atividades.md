@@ -1,6 +1,6 @@
 ## Sobre as atividades
 
-O mapeamento realizado pelo sistema provém da criação de um perfil individual para cada aluno ou egresso, no qual estes deverão inserir suas informações profissionais e pessoais. As informações fornecidas serão processadas para gerar dados relevantes no sistema, permitindo a realização de análises detalhadas, tanto de forma individual quanto coletiva.
+O mapeamento realizado pelo sistema provém da criação de um perfil individual para cada aluno ou egresso, no qual esses poderão inserir suas informações profissionais e pessoais. As informações fornecidas serão processadas para gerar dados relevantes no sistema, permitindo a realização de análises detalhadas, tanto de forma individual quanto coletiva.
 
 Para que isso ocorra, o sistema será estruturado em três diagramas principais:
 
