@@ -1,5 +1,5 @@
 ## Vídeo de Apresentação
-Este tópico foi apresentado em sala de aula.
+Este tópico foi apresentado em sala de aula dia 09/09/2025.
 
 ## Sobre as atividades
 
