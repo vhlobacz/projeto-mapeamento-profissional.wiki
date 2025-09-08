@@ -1,5 +1,6 @@
 ## Vídeo de Apresentação
 Este tópico foi apresentado em sala de aula dia 09/09/2025.
+
 Os diagramas apresentados foram elaborados com base no conteúdo do livro Análise e Design Orientados a Objetos para Sistemas de Informação: Modelagem com UML, OCL e IFML.
 
 ## Sobre as atividades
