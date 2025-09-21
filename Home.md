@@ -8,4 +8,4 @@ Saiba mais:
 
 **2.** [Diagrama de Atividades](https://github.com/vhlobacz/projeto-mapeamento-profissional/wiki/Diagramas-de-Atividades)
 
-**3.** [Modelagem do Banco de Dados](www.google.com.br)
+**3.** [Modelagem do Banco de Dados](https://github.com/vhlobacz/projeto-mapeamento-profissional/wiki/3.-Modelagem-do-Banco-de-Dados)
