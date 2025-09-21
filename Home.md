@@ -6,4 +6,4 @@ Saiba mais:
 
 **1.** [Descrição](https://github.com/vhlobacz/projeto-mapeamento-profissional/wiki/Descri%C3%A7%C3%A3o%E2%80%90do%E2%80%90Projeto)
 
-**2.** [Diagrama de Atividades](https://github.com/vhlobacz/projeto-mapeamento-profissional/wiki/Diagrama-de-Atividades)
+**2.** [Diagrama de Atividades](https://github.com/vhlobacz/projeto-mapeamento-profissional/wiki/Diagramas-de-Atividades)
